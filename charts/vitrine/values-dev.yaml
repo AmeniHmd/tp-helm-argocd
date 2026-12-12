@@ -1,9 +1,9 @@
 # Surcharge pour l'environnement DEV
-replicaCount: 1
+replicaCount: 2
 
 site:
   title: "Vitrine G35"
-  message: "Environnement de développement"
+  message: "Modifié dans Git"
   environment: dev
   color: "#1f9d63"
   features:
